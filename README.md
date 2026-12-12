@@ -13,8 +13,6 @@
 
 ## Prosjekter
 
-<p align="center"><sub>Tre utvalgte prosjekter · Bildene glir rolig inn fra siden</sub></p>
-
 <p align="center"><a href="https://khhashi.github.io/Khhashi/projects/"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/project-carousel.gif" alt="Prosjektkarusell med Nordly, Møteplass og Helsekvalitet. Trykk for å åpne karusellen med piler." width="600"></a></p>
 
 <p align="center">
@@ -24,8 +22,6 @@
   &nbsp;·&nbsp;
   <a href="https://helse-kvalitet-dashboard.vercel.app"><strong>Helsekvalitet · Demo</strong></a>
 </p>
-
-<p align="center"><sub>Trykk på karusellen for manuell visning med piler.</sub></p>
 
 ## Åpen kildekode
 
