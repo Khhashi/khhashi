@@ -13,19 +13,32 @@
 
 ## Prosjekter
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/project-carousel.gif" alt="Prosjektkarusell med Nordly, Møteplass og Helsekvalitet som glir rolig inn fra siden" width="75%">
-</p>
+<p align="center"><sub>Velg et bilde for å åpne demoen. Du kan også bla mellom prosjektene manuelt.</sub></p>
 
-<p align="center">
-  <a href="https://github.com/Khhashi/Nordly"><strong>Nordly</strong></a> · <a href="https://ordermanager-8ym2.onrender.com">Demo</a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/Khhashi/eventhub"><strong>Møteplass</strong></a> · <a href="https://eventmeeting-f3eu.onrender.com/events">Demo</a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/Khhashi/helse-kvalitet-dashboard"><strong>Helsekvalitet</strong></a>
-</p>
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://ordermanager-8ym2.onrender.com"><img src="assets/projects/nordly.jpg" alt="Åpne demoen til Nordly" width="100%"></a><br>
+      <strong>Nordly</strong><br>
+      <sub>.NET · PostgreSQL · Stripe</sub><br>
+      <a href="https://ordermanager-8ym2.onrender.com">Demo</a> · <a href="https://github.com/Khhashi/Nordly">Kildekode</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://eventmeeting-f3eu.onrender.com/events"><img src="assets/projects/moeteplass.jpg" alt="Åpne demoen til Møteplass" width="100%"></a><br>
+      <strong>Møteplass</strong><br>
+      <sub>React · Node.js · MongoDB</sub><br>
+      <a href="https://eventmeeting-f3eu.onrender.com/events">Demo</a> · <a href="https://github.com/Khhashi/eventhub">Kildekode</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://helse-kvalitet-dashboard.vercel.app"><img src="assets/projects/helsekvalitet.jpg" alt="Åpne demoen til Helsekvalitet" width="100%"></a><br>
+      <strong>Helsekvalitet</strong><br>
+      <sub>Next.js · TypeScript · Data visualisering</sub><br>
+      <a href="https://helse-kvalitet-dashboard.vercel.app">Demo</a> · <a href="https://github.com/Khhashi/helse-kvalitet-dashboard">Kildekode</a>
+    </td>
+  </tr>
+</table>
 
-<p align="center"><sub>Prosjektene glir rolig inn fra siden. Bruk lenkene over for å åpne kode og demo.</sub></p>
+<p align="center"><a href="https://khhashi.github.io/Khhashi/projects/"><strong>Åpne prosjektkarusellen og bla selv ↗</strong></a></p>
 
 ## Åpen kildekode
 
