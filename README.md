@@ -14,11 +14,36 @@
 
 ---
 
-## Prosjekter
+## Utvalgte prosjekter
 
-- 🛍️ **[Nordly](https://github.com/Khhashi/Nordly)** — Nettbutikk med .NET 8, PostgreSQL og Stripe Checkout.
-- 🏥 **[Helsekvalitet](https://github.com/Khhashi/helse-kvalitet-dashboard)** — Dashboard for å utforske og sammenligne kvalitetsdata fra sykehus.
-- 🎟️ **[EventHub](https://github.com/Khhashi/eventhub)** — Plattform for arrangementer med søk og kartvisning.
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/Khhashi/Nordly">
+        <img src="https://raw.githubusercontent.com/Khhashi/Nordly/main/docs/screenshots/readme/homepage.jpg" alt="Forsiden til Nordly-nettbutikken" width="100%">
+      </a>
+      <strong><a href="https://github.com/Khhashi/Nordly">Nordly</a></strong><br>
+      <sub>Nettbutikk · .NET 10 · Stripe</sub><br>
+      <a href="https://ordermanager-8ym2.onrender.com">Prøv demoen ↗</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/Khhashi/eventhub">
+        <img src="https://raw.githubusercontent.com/Khhashi/eventhub/main/docs/media/forside.png" alt="Forsiden til Møteplass med neste arrangement" width="100%">
+      </a>
+      <strong><a href="https://github.com/Khhashi/eventhub">Møteplass</a></strong><br>
+      <sub>Arrangementer · React · Node.js</sub><br>
+      <a href="https://eventmeeting-f3eu.onrender.com/events">Prøv demoen ↗</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/Khhashi/helse-kvalitet-dashboard">
+        <img src="https://raw.githubusercontent.com/Khhashi/helse-kvalitet-dashboard/main/docs/media/forside.png" alt="Forsiden til Helsekvalitet med sykehusdata" width="100%">
+      </a>
+      <strong><a href="https://github.com/Khhashi/helse-kvalitet-dashboard">Helsekvalitet</a></strong><br>
+      <sub>Sykehusdata · Next.js · TypeScript</sub><br>
+      <a href="https://github.com/Khhashi/helse-kvalitet-dashboard">Se prosjektet ↗</a>
+    </td>
+  </tr>
+</table>
 
 ## Åpen kildekode
 
