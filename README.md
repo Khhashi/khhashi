@@ -1,29 +1,38 @@
-<h1 align="center">Khalid Hashi 👋</h1>
-
 <p align="center">
-  <strong>Fullstack-utvikler · Oslo</strong><br>
-  Jeg bygger digitale løsninger som er nyttige, enkle å bruke og gode å videreutvikle.
+  <img src="assets/profile-banner.svg" alt="Khalid Hashi — fullstack-utvikler fra Oslo" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://no.linkedin.com/in/khalid-hashi-18b97119a">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:khalidkhalif1507@gmail.com">E-post</a>
+  Jeg bygger digitale løsninger med <strong>React, Next.js og .NET</strong> — og bidrar gjerne til åpen kildekode.
+</p>
+
+<p align="center">
+  <a href="https://no.linkedin.com/in/khalid-hashi-18b97119a">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ta_kontakt-0A66C2?style=flat&logo=linkedin&logoColor=white">
+  </a>
+  &nbsp;
+  <a href="mailto:khalidkhalif1507@gmail.com">
+    <img alt="E-post" src="https://img.shields.io/badge/E--post-Skriv_til_meg-334155?style=flat&logo=gmail&logoColor=white">
+  </a>
 </p>
 
 ---
 
 ## Prosjekter
 
-- **[Nordly](https://github.com/Khhashi/Nordly)** — Nettbutikk med .NET, PostgreSQL og Stripe.
-- **[Helsekvalitet](https://github.com/Khhashi/helse-kvalitet-dashboard)** — Dashboard for å utforske og sammenligne kvalitetsdata fra sykehus.
-- **[EventHub](https://github.com/Khhashi/eventhub)** — Plattform for arrangementer med søk og kart.
+|  |  |
+| --- | --- |
+| 🛍️ **[Nordly](https://github.com/Khhashi/Nordly)** | Nettbutikk med .NET 8, PostgreSQL og Stripe Checkout. |
+| 🏥 **[Helsekvalitet](https://github.com/Khhashi/helse-kvalitet-dashboard)** | Dashboard for å utforske og sammenligne kvalitetsdata fra sykehus. |
+| 🎟️ **[EventHub](https://github.com/Khhashi/eventhub)** | Plattform for arrangementer med søk og kartvisning. |
 
 ## Åpen kildekode
 
-Jeg bidrar til [eInnsyn](https://github.com/felleslosninger/einnsyn-frontend), en løsning fra Digdir for søk i og innsyn i offentlige dokumenter.
+Jeg bidrar til [eInnsyn](https://github.com/felleslosninger/einnsyn-frontend), Digdirs løsning for søk i og innsyn i offentlige dokumenter.
 
-**Noen av bidragene mine:** [Trygg retur etter innlogging](https://github.com/felleslosninger/einnsyn-frontend/pull/417) · [Filterverdier med mellomrom](https://github.com/felleslosninger/einnsyn-frontend/pull/434) · [Oversatte datofilter](https://github.com/felleslosninger/einnsyn-frontend/pull/473) · [Filtre som følger URL-en](https://github.com/felleslosninger/einnsyn-frontend/pull/475) · [Sikker paginering](https://github.com/felleslosninger/einnsyn-frontend/pull/526)
+- [Tryggere retur etter innlogging](https://github.com/felleslosninger/einnsyn-frontend/pull/417)
+- [Bedre søkefiltre](https://github.com/felleslosninger/einnsyn-frontend/pull/434) · [Filtre som følger URL-en](https://github.com/felleslosninger/einnsyn-frontend/pull/475)
+- [Oversatte datofilter](https://github.com/felleslosninger/einnsyn-frontend/pull/473) · [Sikker paginering](https://github.com/felleslosninger/einnsyn-frontend/pull/526)
 
 ## Teknologier
 
