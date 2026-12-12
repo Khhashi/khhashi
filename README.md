@@ -25,7 +25,9 @@
 
 ## Åpen kildekode
 
-Jeg bidrar til [eInnsyn](https://github.com/felleslosninger/einnsyn-frontend), Digdirs løsning for søk i og innsyn i offentlige dokumenter.
+### [felleslosninger/einnsyn-frontend ↗](https://github.com/felleslosninger/einnsyn-frontend)
+
+Digdirs løsning for søk i og innsyn i offentlige dokumenter. Her er noen av bidragene mine:
 
 <table>
   <thead>
