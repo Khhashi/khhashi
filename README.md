@@ -13,33 +13,35 @@
 
 ## Prosjekter
 
-<sub>Velg et prosjekt under for å se bildet, kort beskrivelse og lenker. Du styrer selv hva som åpnes.</sub>
+<p align="center"><sub>Tre utvalgte prosjekter · Trykk på et bilde for å åpne demoen</sub></p>
 
-<details open>
-  <summary><strong>01 · Nordly</strong> — nettbutikk med Stripe-betaling</summary>
-  <br>
-  <a href="https://ordermanager-8ym2.onrender.com"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/nordly.jpg" alt="Nordly nettbutikk" width="720"></a>
-  <p><sub>.NET · PostgreSQL · Stripe</sub></p>
-  <a href="https://ordermanager-8ym2.onrender.com">Åpne demo ↗</a> · <a href="https://github.com/Khhashi/Nordly">Kildekode</a>
-</details>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://ordermanager-8ym2.onrender.com"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/nordly.jpg" alt="Nordly nettbutikk" width="260"></a><br>
+      <strong>Nordly</strong><br>
+      Nettbutikk med handlekurv og Stripe-betaling.<br>
+      <sub>.NET · PostgreSQL · Stripe</sub><br>
+      <a href="https://ordermanager-8ym2.onrender.com">Demo ↗</a> · <a href="https://github.com/Khhashi/Nordly">Kode</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://eventmeeting-f3eu.onrender.com/events"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/moeteplass.jpg" alt="Møteplass med oversikt over arrangementer" width="260"></a><br>
+      <strong>Møteplass</strong><br>
+      Finn, opprett og bli med på arrangementer.<br>
+      <sub>React · Node.js · MongoDB</sub><br>
+      <a href="https://eventmeeting-f3eu.onrender.com/events">Demo ↗</a> · <a href="https://github.com/Khhashi/eventhub">Kode</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://helse-kvalitet-dashboard.vercel.app"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/helsekvalitet.jpg" alt="Helsekvalitet-dashboard med resultater og kart" width="260"></a><br>
+      <strong>Helsekvalitet</strong><br>
+      Sammenlign kvalitetsresultater fra sykehus.<br>
+      <sub>Next.js · TypeScript · Datavisualisering</sub><br>
+      <a href="https://helse-kvalitet-dashboard.vercel.app">Demo ↗</a> · <a href="https://github.com/Khhashi/helse-kvalitet-dashboard">Kode</a>
+    </td>
+  </tr>
+</table>
 
-<details>
-  <summary><strong>02 · Møteplass</strong> — finn og opprett arrangementer</summary>
-  <br>
-  <a href="https://eventmeeting-f3eu.onrender.com/events"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/moeteplass.jpg" alt="Møteplass med oversikt over arrangementer" width="720"></a>
-  <p><sub>React · Node.js · MongoDB · Socket.IO</sub></p>
-  <a href="https://eventmeeting-f3eu.onrender.com/events">Åpne demo ↗</a> · <a href="https://github.com/Khhashi/eventhub">Kildekode</a>
-</details>
-
-<details>
-  <summary><strong>03 · Helsekvalitet</strong> — sammenlign kvalitetsresultater</summary>
-  <br>
-  <a href="https://helse-kvalitet-dashboard.vercel.app"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/helsekvalitet.jpg" alt="Helsekvalitet med sammenligningstabell og kart" width="720"></a>
-  <p><sub>Next.js · TypeScript · Datavisualisering</sub></p>
-  <a href="https://helse-kvalitet-dashboard.vercel.app">Åpne demo ↗</a> · <a href="https://github.com/Khhashi/helse-kvalitet-dashboard">Kildekode</a>
-</details>
-
-<p><a href="https://khhashi.github.io/Khhashi/projects/"><strong>Åpne prosjektkarusellen med piler og manuell navigering ↗</strong></a></p>
+<p align="center"><a href="https://khhashi.github.io/Khhashi/projects/"><strong>Bla mellom prosjektene med piler ↗</strong></a></p>
 
 ## Åpen kildekode
 
