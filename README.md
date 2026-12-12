@@ -18,7 +18,7 @@
 <details open>
   <summary><strong>01 · Nordly</strong> — nettbutikk med Stripe-betaling</summary>
   <br>
-  <a href="https://ordermanager-8ym2.onrender.com"><img src="assets/projects/nordly.jpg" alt="Nordly nettbutikk" width="720"></a>
+  <a href="https://ordermanager-8ym2.onrender.com"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/nordly.jpg" alt="Nordly nettbutikk" width="720"></a>
   <p><sub>.NET · PostgreSQL · Stripe</sub></p>
   <a href="https://ordermanager-8ym2.onrender.com">Åpne demo ↗</a> · <a href="https://github.com/Khhashi/Nordly">Kildekode</a>
 </details>
@@ -26,7 +26,7 @@
 <details>
   <summary><strong>02 · Møteplass</strong> — finn og opprett arrangementer</summary>
   <br>
-  <a href="https://eventmeeting-f3eu.onrender.com/events"><img src="assets/projects/moeteplass.jpg" alt="Møteplass med oversikt over arrangementer" width="720"></a>
+  <a href="https://eventmeeting-f3eu.onrender.com/events"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/moeteplass.jpg" alt="Møteplass med oversikt over arrangementer" width="720"></a>
   <p><sub>React · Node.js · MongoDB · Socket.IO</sub></p>
   <a href="https://eventmeeting-f3eu.onrender.com/events">Åpne demo ↗</a> · <a href="https://github.com/Khhashi/eventhub">Kildekode</a>
 </details>
@@ -34,7 +34,7 @@
 <details>
   <summary><strong>03 · Helsekvalitet</strong> — sammenlign kvalitetsresultater</summary>
   <br>
-  <a href="https://helse-kvalitet-dashboard.vercel.app"><img src="assets/projects/helsekvalitet.jpg" alt="Helsekvalitet med sammenligningstabell og kart" width="720"></a>
+  <a href="https://helse-kvalitet-dashboard.vercel.app"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/helsekvalitet.jpg" alt="Helsekvalitet med sammenligningstabell og kart" width="720"></a>
   <p><sub>Next.js · TypeScript · Datavisualisering</sub></p>
   <a href="https://helse-kvalitet-dashboard.vercel.app">Åpne demo ↗</a> · <a href="https://github.com/Khhashi/helse-kvalitet-dashboard">Kildekode</a>
 </details>
