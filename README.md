@@ -29,7 +29,7 @@ Jeg bidrar til [eInnsyn](https://github.com/felleslosninger/einnsyn-frontend), l
 
 <table>
   <thead>
-    <tr><th>Område</th><th>Utvalgte bidrag</th></tr>
+    <tr><th>Område</th><th>Bidrag</th></tr>
   </thead>
   <tbody>
     <tr>
