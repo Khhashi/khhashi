@@ -14,7 +14,7 @@
 ## Prosjekter
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/project-carousel.gif" alt="Prosjektkarusell med Nordly, Møteplass og Helsekvalitet som glir rolig inn fra siden" width="100%">
+  <img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/project-carousel.gif" alt="Prosjektkarusell med Nordly, Møteplass og Helsekvalitet som glir rolig inn fra siden" width="75%">
 </p>
 
 <p align="center">
