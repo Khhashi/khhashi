@@ -27,9 +27,25 @@
 
 Jeg bidrar til [eInnsyn](https://github.com/felleslosninger/einnsyn-frontend), Digdirs løsning for søk i og innsyn i offentlige dokumenter.
 
-- [Trygg retur etter innlogging](https://github.com/felleslosninger/einnsyn-frontend/pull/417)
-- [Filterverdier med mellomrom](https://github.com/felleslosninger/einnsyn-frontend/pull/434) · [Filtre som følger URL-en](https://github.com/felleslosninger/einnsyn-frontend/pull/475)
-- [Oversatte datofilter](https://github.com/felleslosninger/einnsyn-frontend/pull/473) · [Sikker paginering](https://github.com/felleslosninger/einnsyn-frontend/pull/526)
+<table>
+  <thead>
+    <tr><th>Område</th><th>Utvalgte bidrag</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>🔐 Innlogging</td>
+      <td><a href="https://github.com/felleslosninger/einnsyn-frontend/pull/417">Trygg retur etter innlogging</a></td>
+    </tr>
+    <tr>
+      <td>🔎 Søk og filtre</td>
+      <td><a href="https://github.com/felleslosninger/einnsyn-frontend/pull/434">Filterverdier med mellomrom</a> · <a href="https://github.com/felleslosninger/einnsyn-frontend/pull/475">Filtre som følger URL-en</a></td>
+    </tr>
+    <tr>
+      <td>🧭 Dato og paginering</td>
+      <td><a href="https://github.com/felleslosninger/einnsyn-frontend/pull/473">Oversatte datofilter</a> · <a href="https://github.com/felleslosninger/einnsyn-frontend/pull/526">Sikker paginering</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Teknologier
 
