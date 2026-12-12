@@ -1,9 +1,6 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/profile-banner.svg" alt="Khalid Hashi — fullstack-utvikler fra Oslo" width="100%">
-</p>
-
-<p align="center">
-  Jeg bygger digitale løsninger med <strong>React, Next.js og .NET</strong> — og bidrar gjerne til åpen kildekode.
+  <strong>Fullstack-utvikler i Oslo</strong><br>
+  React · Next.js · TypeScript · .NET
 </p>
 
 <p align="center">
@@ -17,7 +14,7 @@
 ## Prosjekter
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/project-carousel.gif" alt="Automatisk prosjektkarusell som viser Nordly, Møteplass og Helsekvalitet" width="100%">
+  <img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/project-carousel.gif" alt="Prosjektkarusell med Nordly, Møteplass og Helsekvalitet som glir rolig inn fra siden" width="100%">
 </p>
 
 <p align="center">
@@ -28,7 +25,7 @@
   <a href="https://github.com/Khhashi/helse-kvalitet-dashboard"><strong>Helsekvalitet</strong></a>
 </p>
 
-<p align="center"><sub>Visningen bytter prosjekt automatisk. Bruk lenkene over for å åpne kode og demo.</sub></p>
+<p align="center"><sub>Prosjektene glir rolig inn fra siden. Bruk lenkene over for å åpne kode og demo.</sub></p>
 
 ## Åpen kildekode
 
