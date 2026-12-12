@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Khalid Hashi — Fullstack-utvikler</title>
+  <desc id="desc">En mørk, moderne bannerillustrasjon med kodegrafikk og teksten Fullstack-utvikler fra Oslo.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101a2d"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#63e6be"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#2563eb" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <circle cx="1040" cy="95" r="270" fill="url(#glow)"/>
+  <path d="M0 225 C240 195 360 275 600 235 S950 195 1200 225" fill="none" stroke="#334155" stroke-opacity=".28"/>
+  <g opacity=".2" stroke="#64748b">
+    <path d="M0 42H1200M0 84H1200M0 126H1200M0 168H1200M0 210H1200M0 252H1200"/>
+    <path d="M70 0V280M112 0V280M154 0V280M196 0V280M238 0V280M280 0V280M322 0V280M364 0V280M406 0V280M448 0V280M490 0V280M532 0V280M574 0V280M616 0V280M658 0V280M700 0V280M742 0V280M784 0V280M826 0V280M868 0V280M910 0V280M952 0V280M994 0V280M1036 0V280M1078 0V280M1120 0V280M1162 0V280"/>
+  </g>
+  <rect x="72" y="55" width="7" height="170" rx="3.5" fill="url(#accent)"/>
+  <text x="108" y="112" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="700">Khalid Hashi</text>
+  <text x="110" y="153" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="500">Fullstack-utvikler · Oslo</text>
+  <rect x="110" y="180" width="125" height="28" rx="14" fill="#163c3a"/>
+  <circle cx="127" cy="194" r="4" fill="#63e6be"/>
+  <text x="140" y="199" fill="#a7f3d0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">ÅPEN KILDEKODE</text>
+  <g transform="translate(765 55)">
+    <rect width="340" height="170" rx="14" fill="#0b1220" fill-opacity=".8" stroke="#334155"/>
+    <path d="M0 42H340" stroke="#334155"/>
+    <circle cx="22" cy="21" r="5" fill="#fb7185"/>
+    <circle cx="42" cy="21" r="5" fill="#fbbf24"/>
+    <circle cx="62" cy="21" r="5" fill="#34d399"/>
+    <text x="24" y="86" fill="#60a5fa" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="21">&lt;</text>
+    <text x="43" y="86" fill="#c4b5fd" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="21">build</text>
+    <text x="105" y="86" fill="#63e6be" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="21">useful</text>
+    <text x="177" y="86" fill="#60a5fa" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="21">things</text>
+    <text x="252" y="86" fill="#60a5fa" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="21">/&gt;</text>
+    <rect x="24" y="111" width="104" height="8" rx="4" fill="#334155"/>
+    <rect x="24" y="132" width="190" height="8" rx="4" fill="#1e3a5f"/>
+    <rect x="24" y="153" width="145" height="8" rx="4" fill="#164e46"/>
+    <circle cx="279" cy="132" r="26" fill="#102b31" stroke="#2dd4bf" stroke-opacity=".65"/>
+    <path d="M269 132l7 7 14-16" fill="none" stroke="#63e6be" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="72" y="258" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13">REACT · NEXT.JS · TYPESCRIPT · .NET</text>
+</svg>
