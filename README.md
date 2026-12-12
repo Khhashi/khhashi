@@ -33,16 +33,12 @@ Jeg bidrar til [eInnsyn](https://github.com/felleslosninger/einnsyn-frontend), D
   </thead>
   <tbody>
     <tr>
-      <td>🔐 Innlogging</td>
-      <td><a href="https://github.com/felleslosninger/einnsyn-frontend/pull/417">Trygg retur etter innlogging</a></td>
+      <td>🔐 Sikkerhet</td>
+      <td><a href="https://github.com/felleslosninger/einnsyn-frontend/pull/417">Trygg retur etter innlogging</a> · <a href="https://github.com/felleslosninger/einnsyn-frontend/pull/526">Validering av pagineringslenker</a></td>
     </tr>
     <tr>
       <td>🔎 Søk og filtre</td>
-      <td><a href="https://github.com/felleslosninger/einnsyn-frontend/pull/434">Filterverdier med mellomrom</a> · <a href="https://github.com/felleslosninger/einnsyn-frontend/pull/475">Filtre som følger URL-en</a></td>
-    </tr>
-    <tr>
-      <td>🧭 Dato og paginering</td>
-      <td><a href="https://github.com/felleslosninger/einnsyn-frontend/pull/473">Oversatte datofilter</a> · <a href="https://github.com/felleslosninger/einnsyn-frontend/pull/526">Sikker paginering</a></td>
+      <td><a href="https://github.com/felleslosninger/einnsyn-frontend/pull/434">Filterverdier med mellomrom</a> · <a href="https://github.com/felleslosninger/einnsyn-frontend/pull/475">Filtre som følger URL-en</a> · <a href="https://github.com/felleslosninger/einnsyn-frontend/pull/473">Oversatte datofilter</a></td>
     </tr>
   </tbody>
 </table>
