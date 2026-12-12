@@ -13,35 +13,19 @@
 
 ## Prosjekter
 
-<p align="center"><sub>Tre utvalgte prosjekter · Trykk på et bilde for å åpne demoen</sub></p>
+<p align="center"><sub>Tre utvalgte prosjekter · Bildene glir rolig inn fra siden</sub></p>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://ordermanager-8ym2.onrender.com"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/nordly.jpg" alt="Nordly nettbutikk" width="260"></a><br>
-      <strong>Nordly</strong><br>
-      Nettbutikk med handlekurv og Stripe-betaling.<br>
-      <sub>.NET · PostgreSQL · Stripe</sub><br>
-      <a href="https://ordermanager-8ym2.onrender.com">Demo ↗</a> · <a href="https://github.com/Khhashi/Nordly">Kode</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://eventmeeting-f3eu.onrender.com/events"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/moeteplass.jpg" alt="Møteplass med oversikt over arrangementer" width="260"></a><br>
-      <strong>Møteplass</strong><br>
-      Finn, opprett og bli med på arrangementer.<br>
-      <sub>React · Node.js · MongoDB</sub><br>
-      <a href="https://eventmeeting-f3eu.onrender.com/events">Demo ↗</a> · <a href="https://github.com/Khhashi/eventhub">Kode</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://helse-kvalitet-dashboard.vercel.app"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/helsekvalitet.jpg" alt="Helsekvalitet-dashboard med resultater og kart" width="260"></a><br>
-      <strong>Helsekvalitet</strong><br>
-      Sammenlign kvalitetsresultater fra sykehus.<br>
-      <sub>Next.js · TypeScript · Datavisualisering</sub><br>
-      <a href="https://helse-kvalitet-dashboard.vercel.app">Demo ↗</a> · <a href="https://github.com/Khhashi/helse-kvalitet-dashboard">Kode</a>
-    </td>
-  </tr>
-</table>
+<p align="center"><a href="https://khhashi.github.io/Khhashi/projects/"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/project-carousel.gif" alt="Prosjektkarusell med Nordly, Møteplass og Helsekvalitet. Trykk for å åpne karusellen med piler." width="600"></a></p>
 
-<p align="center"><a href="https://khhashi.github.io/Khhashi/projects/"><strong>Bla mellom prosjektene med piler ↗</strong></a></p>
+<p align="center">
+  <a href="https://ordermanager-8ym2.onrender.com"><strong>Nordly · Demo</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://eventmeeting-f3eu.onrender.com/events"><strong>Møteplass · Demo</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://helse-kvalitet-dashboard.vercel.app"><strong>Helsekvalitet · Demo</strong></a>
+</p>
+
+<p align="center"><sub>Trykk på karusellen for manuell visning med piler.</sub></p>
 
 ## Åpen kildekode
 
