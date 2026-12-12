@@ -42,8 +42,8 @@
     .dot { width:9px; height:9px; padding:0; border:0; border-radius:50%; background:#c9cdd1; cursor:pointer; }
     .dot[aria-current="true"] { width:24px; border-radius:8px; background:var(--accent); }
     .hint { color:var(--muted); font-size:13px; text-align:center; margin:12px auto 0; }
-    .card.enter { animation:enter .28s ease both; }
-    @keyframes enter { from { opacity:.55; transform:translateX(16px); } to { opacity:1; transform:translateX(0); } }
+    .card.enter { animation:enter .46s cubic-bezier(.22,.7,.25,1) both; }
+    @keyframes enter { from { opacity:.82; transform:translateX(12px); } to { opacity:1; transform:translateX(0); } }
     :focus-visible { outline:3px solid #bd765b; outline-offset:3px; }
     @media (max-width:760px) {
       .wrap { padding:22px 16px 38px; }
@@ -120,6 +120,16 @@
       }
     ];
     let active = 0;
+    let requested = 0;
+    const imageLoads = new Map(projects.map((project) => {
+      const preview = new Image();
+      const loaded = new Promise((resolve) => {
+        preview.onload = () => resolve(true);
+        preview.onerror = () => resolve(false);
+      });
+      preview.src = project.image;
+      return [project.name, loaded];
+    }));
     const card = document.getElementById("project-card");
     const title = document.getElementById("project-title");
     const image = document.getElementById("preview-image");
@@ -137,7 +147,7 @@
     function render() {
       const project = projects[active];
       title.textContent = project.name;
-      image.src = project.image;
+      if (image.getAttribute("src") !== project.image) image.src = project.image;
       image.alt = project.alt;
       imageLink.href = project.demo;
       summary.textContent = project.summary;
@@ -167,14 +177,17 @@
       card.classList.add("enter");
     }
 
-    function show(index) {
-      if (index < 0 || index >= projects.length || index === active) return;
+    async function show(index) {
+      if (index < 0 || index >= projects.length || index === requested) return;
+      requested = index;
+      await imageLoads.get(projects[index].name);
+      if (requested !== index) return;
       active = index;
       render();
     }
 
-    previous.addEventListener("click", () => show(active - 1));
-    next.addEventListener("click", () => show(active + 1));
+    previous.addEventListener("click", () => show(requested - 1));
+    next.addEventListener("click", () => show(requested + 1));
     document.addEventListener("keydown", (event) => {
       if (!document.querySelector(".carousel").contains(document.activeElement)) return;
       if (event.key === "ArrowLeft") show(active - 1);
