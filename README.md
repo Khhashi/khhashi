@@ -1,4 +1,4 @@
-<h1 align="center">Hei, Jeg er Khalid </h1>
+<h1 align="center">Hei, Jeg er Khalid ✌🏿 </h1>
 
 ## Prosjekter
 
