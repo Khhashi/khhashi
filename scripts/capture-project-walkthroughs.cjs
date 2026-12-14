@@ -32,7 +32,7 @@ const cursorOverlay = () => {
   else install();
 };
 
-async function glideClick(page, locator, pause = 850) {
+async function glideClick(page, locator, pause = 700) {
   const target = locator.first();
   await target.waitFor({ state: "visible", timeout: 15000 });
   await target.scrollIntoViewIfNeeded();
@@ -41,12 +41,22 @@ async function glideClick(page, locator, pause = 850) {
   if (!box) throw new Error("Target is not visible in the viewport");
   const x = Math.min(Math.max(box.x + box.width / 2, 12), viewport.width - 12);
   const y = Math.min(Math.max(box.y + box.height / 2, 12), viewport.height - 12);
-  await page.mouse.move(x, y, { steps: 54 });
+  const start = page.walkCursorPosition || { x: 1160, y: 44 };
+  const movementSteps = 30;
+  for (let step = 1; step <= movementSteps; step += 1) {
+    const progress = step / movementSteps;
+    await page.mouse.move(
+      start.x + (x - start.x) * progress,
+      start.y + (y - start.y) * progress,
+    );
+    await page.waitForTimeout(24);
+  }
+  page.walkCursorPosition = { x, y };
   await page.waitForTimeout(pause);
   await page.mouse.down();
   await page.waitForTimeout(120);
   await page.mouse.up();
-  await page.waitForTimeout(1500);
+  await page.waitForTimeout(1100);
 }
 
 async function slowScroll(page, distance) {
@@ -71,7 +81,9 @@ async function recordProject(browser, name, url, flow) {
   const page = await context.newPage();
   page.setDefaultTimeout(15000);
   await page.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 });
-  await page.waitForTimeout(1800);
+  await page.mouse.move(1160, 44);
+  page.walkCursorPosition = { x: 1160, y: 44 };
+  await page.waitForTimeout(1400);
   await flow(page);
   await page.waitForTimeout(1000);
   await context.close();
@@ -82,7 +94,7 @@ async function recordProject(browser, name, url, flow) {
   if (!video) throw new Error(`No video was recorded for ${name}`);
 
   const gif = path.join(outputDir, `${name}.gif`);
-  const filter = "fps=14,scale=900:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=128:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=4";
+  const filter = "fps=15,scale=760:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=4";
   execFileSync("ffmpeg", ["-y", "-i", video, "-vf", filter, "-loop", "0", gif], { stdio: "inherit" });
   console.log(`Saved ${gif}`);
 }
@@ -109,7 +121,7 @@ async function recordProject(browser, name, url, flow) {
     });
 
     await recordProject(browser, "helsekvalitet", "https://helse-kvalitet-dashboard.vercel.app/", async page => {
-      await glideClick(page, page.getByRole("checkbox", { name: "Smerter", exact: true }));
+      await glideClick(page, page.getByText("Smerter", { exact: true }).first());
       const search = page.getByRole("searchbox", { name: "Søk etter sykehus eller by" });
       await glideClick(page, search, 350);
       await page.keyboard.type("Bergen", { delay: 135 });
