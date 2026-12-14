@@ -144,7 +144,6 @@ async function recordProject(browser, name, url, flow) {
       const allYears = page.getByRole("button", { name: /Se alle år og tall/ }).first();
       if (await allYears.count()) await glideClick(page, allYears);
       await glideClick(page, page.getByRole("link", { name: "Til oversikten", exact: true }));
-      await glideClick(page, page.locator('a[href*="/hospital/Akershus"]').first());
     });
   } finally {
     await browser.close();
