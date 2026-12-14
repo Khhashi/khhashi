@@ -36,4 +36,3 @@
   </tr>
 </table>
 
-<p align="center"><a href="https://khhashi.github.io/Khhashi/projects/">Se prosjektene ett og ett i karusellen →</a></p>
