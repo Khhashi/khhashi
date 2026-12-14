@@ -1,0 +1,5 @@
+# GitHub Pages hopper over filer og mapper som starter med _. Next.js bruker slike navn i projects/.
+include:
+  - _next
+  - "__next*"
+  - _not-found
