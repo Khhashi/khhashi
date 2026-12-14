@@ -110,9 +110,8 @@ async function recordProject(browser, name, url, flow) {
       await glideClick(page, product);
       await glideClick(page, page.getByRole("button", { name: "Flere", exact: true }));
       await glideClick(page, page.getByRole("button", { name: "Legg i handlekurv", exact: true }));
-      const cart = page.locator("a.cart-bar-summary");
-      await glideClick(page, cart);
-      await glideClick(page, page.getByRole("link", { name: "Fortsett å handle", exact: true }));
+      await glideClick(page, page.getByRole("link", { name: /Handlekurv/ }));
+      await glideClick(page, page.getByRole("button", { name: "Lukk handlekurven", exact: true }));
       await glideClick(page, page.getByRole("link", { name: "Logg inn", exact: true }));
     });
 
