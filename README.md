@@ -13,24 +13,23 @@
     <td width="33%" valign="top">
       <a href="https://ordermanager-8ym2.onrender.com"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/nordly.jpg" alt="Forsiden til nettbutikken Nordly" width="100%"></a>
       <h3>Nordly</h3>
-      <p>Nettbutikk med handlekurv, innlogging med engangskode og betaling med Stripe.</p>
+      <p>Nettbutikk med handlekurv,<br>innlogging med engangskode og<br>betaling med Stripe.</p>
       <p><sub>.NET · PostgreSQL · Stripe</sub></p>
       <p><a href="https://ordermanager-8ym2.onrender.com"><strong>Demo</strong></a> · <a href="https://github.com/Khhashi/Nordly">Kode</a></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://eventmeeting-f3eu.onrender.com/events"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/moeteplass.jpg" alt="Oversikt over arrangementer i Møteplass" width="100%"></a>
       <h3>Møteplass</h3>
-      <p>Finn, lag og bli med på arrangementer, med oppdateringer i sanntid.</p>
+      <p>Finn, opprett og bli med på<br>arrangementer, med oppdateringer<br>i sanntid.</p>
       <p><sub>React · Node.js · MongoDB · Socket.IO</sub></p>
       <p><a href="https://eventmeeting-f3eu.onrender.com/events"><strong>Demo</strong></a> · <a href="https://github.com/Khhashi/eventhub">Kode</a></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://helse-kvalitet-dashboard.vercel.app"><img src="https://raw.githubusercontent.com/Khhashi/Khhashi/main/assets/projects/helsekvalitet.jpg" alt="Kvalitetsdata for helseforetak i tabell og på kart" width="100%"></a>
       <h3>Helsekvalitet</h3>
-      <p>Kvalitetsdata for helseforetak, vist i tabell og på kart.</p>
+      <p>Utforsk kvalitetsdata for<br>helseforetak, vist i tabell og<br>på kart.</p>
       <p><sub>Next.js · TypeScript · Datavisualisering</sub></p>
       <p><a href="https://helse-kvalitet-dashboard.vercel.app"><strong>Demo</strong></a> · <a href="https://github.com/Khhashi/helse-kvalitet-dashboard">Kode</a></p>
     </td>
   </tr>
 </table>
-
