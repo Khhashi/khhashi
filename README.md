@@ -1,8 +1,4 @@
-<h1 align="center">Khalid Hashi</h1>
-
-<p align="center">
-  <a href="https://no.linkedin.com/in/khalid-hashi-18b97119a">LinkedIn</a>
-</p>
+<h1 align="center">Hei, Jeg er Khalid Hashi </h1>
 
 ## Prosjekter
 
