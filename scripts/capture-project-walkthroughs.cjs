@@ -1,0 +1,137 @@
+const fs = require("node:fs");
+const path = require("node:path");
+const { execFileSync } = require("node:child_process");
+const { chromium } = require("playwright");
+
+const workspace = process.env.GITHUB_WORKSPACE || process.cwd();
+const videoDir = path.join(process.env.RUNNER_TEMP || workspace, "project-preview-recordings");
+const outputDir = path.join(workspace, "assets", "project-walkthroughs");
+const viewport = { width: 1280, height: 800 };
+
+fs.mkdirSync(videoDir, { recursive: true });
+fs.mkdirSync(outputDir, { recursive: true });
+
+const cursorOverlay = `() => {
+  const install = () => {
+    if (document.getElementById("walkthrough-cursor")) return;
+    const style = document.createElement("style");
+    style.textContent = `
+      #walkthrough-cursor {
+        position: fixed; z-index: 2147483647; left: 0; top: 0; width: 18px; height: 18px;
+        border: 2px solid #17212b; border-radius: 50%; background: rgba(255,255,255,.9);
+        box-shadow: 0 1px 5px rgba(0,0,0,.4), 0 0 0 2px rgba(255,255,255,.55);
+        pointer-events: none; transform: translate3d(-30px,-30px,0); transition: transform 45ms linear, scale 100ms ease;
+        will-change: transform;
+      }
+      #walkthrough-cursor::after {
+        content: ""; position: absolute; width: 5px; height: 5px; left: 5px; top: 5px;
+        border-radius: 50%; background: #1677ff;
+      }
+      #walkthrough-cursor.down { scale: .72; }
+    `;
+    const cursor = document.createElement("div");
+    cursor.id = "walkthrough-cursor";
+    document.documentElement.append(style, cursor);
+    document.addEventListener("mousemove", event => {
+      cursor.style.transform = `translate3d(${event.clientX - 9}px,${event.clientY - 9}px,0)`;
+    }, { passive: true });
+    document.addEventListener("mousedown", () => cursor.classList.add("down"), true);
+    document.addEventListener("mouseup", () => cursor.classList.remove("down"), true);
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", install, { once: true });
+  else install();
+}`;
+
+async function glideClick(page, locator, pause = 850) {
+  const target = locator.first();
+  await target.waitFor({ state: "visible", timeout: 15000 });
+  await target.scrollIntoViewIfNeeded();
+  await page.waitForTimeout(350);
+  const box = await target.boundingBox();
+  if (!box) throw new Error("Target is not visible in the viewport");
+  const x = Math.min(Math.max(box.x + box.width / 2, 12), viewport.width - 12);
+  const y = Math.min(Math.max(box.y + box.height / 2, 12), viewport.height - 12);
+  await page.mouse.move(x, y, { steps: 54 });
+  await page.waitForTimeout(pause);
+  await page.mouse.down();
+  await page.waitForTimeout(120);
+  await page.mouse.up();
+  await page.waitForTimeout(1500);
+}
+
+async function slowScroll(page, distance) {
+  const direction = Math.sign(distance);
+  let remaining = Math.abs(distance);
+  while (remaining > 0) {
+    const step = Math.min(190, remaining);
+    await page.mouse.move(1120, 700, { steps: 10 });
+    await page.mouse.wheel(0, direction * step);
+    await page.waitForTimeout(260);
+    remaining -= step;
+  }
+}
+
+async function recordProject(browser, name, url, flow) {
+  const before = new Set(fs.readdirSync(videoDir));
+  const context = await browser.newContext({
+    viewport,
+    recordVideo: { dir: videoDir, size: viewport },
+  });
+  await context.addInitScript(cursorOverlay);
+  const page = await context.newPage();
+  page.setDefaultTimeout(15000);
+  await page.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 });
+  await page.waitForTimeout(1800);
+  await flow(page);
+  await page.waitForTimeout(1000);
+  await context.close();
+
+  const video = fs.readdirSync(videoDir)
+    .filter(file => file.endsWith(".webm") && !before.has(file))
+    .map(file => path.join(videoDir, file))[0];
+  if (!video) throw new Error(`No video was recorded for ${name}`);
+
+  const gif = path.join(outputDir, `${name}.gif`);
+  const filter = "fps=14,scale=900:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=128:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=4";
+  execFileSync("ffmpeg", ["-y", "-i", video, "-vf", filter, "-loop", "0", gif], { stdio: "inherit" });
+  console.log(`Saved ${gif}`);
+}
+
+(async () => {
+  const browser = await chromium.launch({ headless: true });
+  try {
+    await recordProject(browser, "nordly", "https://ordermanager-8ym2.onrender.com/", async page => {
+      await slowScroll(page, 650);
+      const product = page.locator('a[href="/Products/Details/67e8ef65-1bad-5e75-9ff4-6475b1185cd1"]').first();
+      await glideClick(page, product);
+      await glideClick(page, page.getByRole("button", { name: "Legg i handlekurv" }));
+      await glideClick(page, page.getByRole("link", { name: /Handlekurv/ }));
+    });
+
+    await recordProject(browser, "moeteplass", "https://eventmeeting-f3eu.onrender.com/events", async page => {
+      const event = page.locator('a[href*="/events/"]').first();
+      await glideClick(page, event);
+      await glideClick(page, page.getByRole("link", { name: "Alle arrangementer" }));
+      await glideClick(page, page.getByRole("link", { name: "Opprett", exact: true }));
+      await page.waitForTimeout(1000);
+      const profile = page.getByRole("link", { name: "Profil", exact: true });
+      if (await profile.count()) await glideClick(page, profile);
+    });
+
+    await recordProject(browser, "helsekvalitet", "https://helse-kvalitet-dashboard.vercel.app/", async page => {
+      await glideClick(page, page.getByRole("checkbox", { name: "Smerter", exact: true }));
+      const search = page.getByRole("searchbox", { name: "Søk etter sykehus eller by" });
+      await glideClick(page, search, 350);
+      await page.keyboard.type("Bergen", { delay: 135 });
+      await page.waitForTimeout(900);
+      await glideClick(page, page.locator('a[href*="/hospital/Bergen"]').first());
+      const allYears = page.getByRole("button", { name: /Se alle år og tall/ }).first();
+      if (await allYears.count()) await glideClick(page, allYears);
+    });
+  } finally {
+    await browser.close();
+  }
+})().catch(error => {
+  console.error(error);
+  process.exitCode = 1;
+});
