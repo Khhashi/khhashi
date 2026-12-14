@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://no.linkedin.com/in/khalid-hashi-18b97119a">LinkedIn</a>
   &nbsp;·&nbsp;
-  <a href="mailto:khalidkhalif1507@gmail.com">E-post</a>
+  <a href="mailto:khalidkhalif1507@gmail.com">khalidkhalif1507@gmail.com</a>
 </p>
 
 ## Prosjekter
