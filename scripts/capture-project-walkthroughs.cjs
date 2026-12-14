@@ -103,9 +103,10 @@ async function recordProject(browser, name, url, flow) {
   const browser = await chromium.launch({ headless: true });
   try {
     await recordProject(browser, "nordly", "https://ordermanager-8ym2.onrender.com/", async page => {
-      await glideClick(page, page.getByRole("link", { name: "Nyheter", exact: true }));
-      await slowScroll(page, 420);
-      const product = page.locator('a[href="/Products/Details/67e8ef65-1bad-5e75-9ff4-6475b1185cd1"]').first();
+      await glideClick(page, page.getByRole("link", { name: "Se alle produkter", exact: true }));
+      await slowScroll(page, 240);
+      await glideClick(page, page.getByRole("link", { name: /Kjøkken 4 varer/ }).first());
+      const product = page.getByRole("link", { name: "Alba keramikk kopp", exact: true });
       await glideClick(page, product);
       await glideClick(page, page.getByRole("button", { name: "Flere", exact: true }));
       await glideClick(page, page.getByRole("button", { name: "Legg i handlekurv", exact: true }));
