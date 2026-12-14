@@ -5,7 +5,6 @@
   &nbsp;·&nbsp;
   <a href="mailto:khalidkhalif1507@gmail.com">E-post</a>
   &nbsp;·&nbsp;
-  <a href="https://khhashi.github.io/Khhashi/projects/">Bla i prosjektene</a>
 </p>
 
 ## Prosjekter
