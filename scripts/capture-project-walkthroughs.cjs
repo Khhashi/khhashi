@@ -11,36 +11,26 @@ const viewport = { width: 1280, height: 800 };
 fs.mkdirSync(videoDir, { recursive: true });
 fs.mkdirSync(outputDir, { recursive: true });
 
-const cursorOverlay = `() => {
+const cursorOverlay = () => {
   const install = () => {
     if (document.getElementById("walkthrough-cursor")) return;
     const style = document.createElement("style");
-    style.textContent = `
-      #walkthrough-cursor {
-        position: fixed; z-index: 2147483647; left: 0; top: 0; width: 18px; height: 18px;
-        border: 2px solid #17212b; border-radius: 50%; background: rgba(255,255,255,.9);
-        box-shadow: 0 1px 5px rgba(0,0,0,.4), 0 0 0 2px rgba(255,255,255,.55);
-        pointer-events: none; transform: translate3d(-30px,-30px,0); transition: transform 45ms linear, scale 100ms ease;
-        will-change: transform;
-      }
-      #walkthrough-cursor::after {
-        content: ""; position: absolute; width: 5px; height: 5px; left: 5px; top: 5px;
-        border-radius: 50%; background: #1677ff;
-      }
-      #walkthrough-cursor.down { scale: .72; }
-    `;
+    style.textContent =
+      "#walkthrough-cursor{position:fixed;z-index:2147483647;left:0;top:0;width:18px;height:18px;border:2px solid #17212b;border-radius:50%;background:rgba(255,255,255,.9);box-shadow:0 1px 5px rgba(0,0,0,.4),0 0 0 2px rgba(255,255,255,.55);pointer-events:none;transform:translate3d(-30px,-30px,0);transition:transform 45ms linear,scale 100ms ease;will-change:transform}" +
+      "#walkthrough-cursor:after{content:'';position:absolute;width:5px;height:5px;left:5px;top:5px;border-radius:50%;background:#1677ff}" +
+      "#walkthrough-cursor.down{scale:.72}";
     const cursor = document.createElement("div");
     cursor.id = "walkthrough-cursor";
     document.documentElement.append(style, cursor);
     document.addEventListener("mousemove", event => {
-      cursor.style.transform = `translate3d(${event.clientX - 9}px,${event.clientY - 9}px,0)`;
+      cursor.style.transform = "translate3d(" + (event.clientX - 9) + "px," + (event.clientY - 9) + "px,0)";
     }, { passive: true });
     document.addEventListener("mousedown", () => cursor.classList.add("down"), true);
     document.addEventListener("mouseup", () => cursor.classList.remove("down"), true);
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", install, { once: true });
   else install();
-}`;
+};
 
 async function glideClick(page, locator, pause = 850) {
   const target = locator.first();
