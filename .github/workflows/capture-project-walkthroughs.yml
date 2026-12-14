@@ -1,0 +1,43 @@
+name: Capture expanded project walkthroughs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/capture-project-walkthroughs.cjs"
+      - ".github/workflows/capture-project-walkthroughs.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright and video tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          mkdir -p "$RUNNER_TEMP/preview-recorder"
+          cd "$RUNNER_TEMP/preview-recorder"
+          npm init -y
+          npm install playwright
+          npx playwright install --with-deps chromium
+      - name: Record expanded walkthroughs
+        run: node scripts/capture-project-walkthroughs.cjs
+        env:
+          NODE_PATH: ${{ runner.temp }}/preview-recorder/node_modules
+      - name: Save previews to the profile repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+Khhashi@users.noreply.github.com"
+          git add assets/project-walkthroughs/*.gif
+          git commit -m "Expand animated project walkthroughs"
+          git push
